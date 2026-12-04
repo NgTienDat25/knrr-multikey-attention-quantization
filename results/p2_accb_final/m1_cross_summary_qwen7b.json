@@ -1,0 +1,26 @@
+{
+  "n_retrieval_heads": 153,
+  "kappa_retrieval_mean": 1.6079,
+  "kappa_soft_mean": 1.3415,
+  "snr_drop_250_retrieval_pct": -0.14,
+  "rho_bos_final_layer": 0.99996,
+  "rho_tok_final_layer": 0.96632,
+  "bos_norm_ratio_median": 182.79,
+  "gamma_star_k1_retrieval_mean": 0.9582,
+  "gamma_star_k4_retrieval_mean": 0.9719,
+  "lam_opt_vo_mean": 0.9691,
+  "lam_opt_mlp_mean": 0.9645,
+  "beta_ohb_vo_mean": 1.0513,
+  "beta_ohb_mlp_mean": 1.1012,
+  "proj_eta_H_25": {
+    "q_proj": 0.009257,
+    "k_proj": 0.005851,
+    "v_proj": 0.011441,
+    "o_proj": 0.014633,
+    "gate_proj": 0.007355,
+    "up_proj": 0.017968,
+    "down_proj": 0.009879
+  },
+  "layers_up_gt_gate": 28,
+  "num_layers": 28
+}

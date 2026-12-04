@@ -1,0 +1,138 @@
+[{"stream_name":"stderr","time":10.912793148,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":10.912841522,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":12.387013715,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.387054252,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.387059953,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.38707003,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.139309703,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.139341623,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.139347769,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.139352311,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.614885002,"data":"index, name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":14.614917255,"data":"0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":14.614921189,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":14.787370955,"data":"=== GPU Topology ===\n"}
+,{"stream_name":"stdout","time":14.78739752,"data":"index, name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":14.787402122,"data":"0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":14.787406212,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":60.165809178,"data":"[bootstrap] Copied auto-extracted /kaggle/input/datasets/t4mch1nh/pf-scd-exp-code -\u003e /tmp/pf_scd_exp\n"}
+,{"stream_name":"stdout","time":67.883788872,"data":"[bootstrap] PyTorch=2.11.0+cu130 | Transformers=5.20.2 | GPUs=2\n"}
+,{"stream_name":"stdout","time":188.399555435,"data":"\n"}
+,{"stream_name":"stdout","time":188.399610441,"data":"==================================================================\n"}
+,{"stream_name":"stdout","time":188.399617254,"data":"=== STARTING K-NRR PROBE M1 FOR qwen7b (deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) ===\n"}
+,{"stream_name":"stdout","time":188.399622368,"data":"==================================================================\n"}
+,{"stream_name":"stderr","time":188.509565143,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":188.509593171,"data":"\n"}
+,{"stream_name":"stderr","time":188.509599666,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":190.388926323,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":190.388952645,"data":"\n"}
+,{"stream_name":"stderr","time":190.388958079,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":306.851248781,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":306.851922933,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":306.851956113,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":306.851964464,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":306.851968829,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":306.851972766,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":306.851976223,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":306.851980026,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":306.851983767,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":306.851987409,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":306.851991411,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":306.851995019,"data":"Exception encountered at \"In [3]\":\n"}
+,{"stream_name":"stderr","time":306.851998413,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":306.852001909,"data":"HfUriError                                Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":306.852005283,"data":"/tmp/ipykernel_24/4220172522.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":306.852008954,"data":"      1 # Cell 2 (Acc B - t4mch1nh): Run Probe M1 on DeepSeek-R1-Distill-Qwen-7B (Biased GQA 7:1 + FKL Scale Audit)\n"}
+,{"stream_name":"stderr","time":306.852012617,"data":"----\u003e 2 res_qwen7b = run_full_m1_for_model(\n"}
+,{"stream_name":"stderr","time":306.852016581,"data":"      3     model_tag=\"qwen7b\",\n"}
+,{"stream_name":"stderr","time":306.852019948,"data":"      4     model_id=\"deepseek-ai/DeepSeek-R1-Distill-Qwen-7B\",\n"}
+,{"stream_name":"stderr","time":306.852023559,"data":"      5     do_fkl_audit=True,\n"}
+,{"stream_name":"stderr","time":306.852027012,"data":"\n"}
+,{"stream_name":"stderr","time":306.852030367,"data":"/tmp/ipykernel_24/3927358702.py in run_full_m1_for_model(model_tag, model_id, do_fkl_audit)\n"}
+,{"stream_name":"stderr","time":306.852033605,"data":"   1327 \n"}
+,{"stream_name":"stderr","time":306.852036778,"data":"   1328     is_lrm = (\"r1\" in model_id.lower()) or (\"qwen3\" in model_id.lower())\n"}
+,{"stream_name":"stderr","time":306.852040759,"data":"-\u003e 1329     calib_ids, calib_stats = build_calib_tokens(tokenizer, model, is_lrm=is_lrm, n_seq=64, seq_len=1024, seed=42)\n"}
+,{"stream_name":"stderr","time":306.852045234,"data":"   1330     passages = build_ruler_m1_passages(tokenizer, context_len=4096, n_single=12, n_multi=12, seed=42)\n"}
+,{"stream_name":"stderr","time":306.852050461,"data":"   1331 \n"}
+,{"stream_name":"stderr","time":306.852054299,"data":"\n"}
+,{"stream_name":"stderr","time":306.852057704,"data":"/tmp/ipykernel_24/3927358702.py in build_calib_tokens(tokenizer, model_fp16, is_lrm, n_seq, seq_len, seed)\n"}
+,{"stream_name":"stderr","time":306.852062659,"data":"     69     \"\"\"Build 64 x 1024 calibration tokens: 50% WikiText-2 + 50% EOS-unlocked on-policy rollouts (fixing 0% EOS bug!).\"\"\"\n"}
+,{"stream_name":"stderr","time":306.852073215,"data":"     70     rng = random.Random(seed)\n"}
+,{"stream_name":"stderr","time":306.852076668,"data":"---\u003e 71     ds = load_dataset(\"wikitext\", \"wikitext-2-raw-v1\", split=\"train\")\n"}
+,{"stream_name":"stderr","time":306.852080423,"data":"     72     full_text = \"\\n\\n\".join([t for t in ds[\"text\"] if t and len(t.strip()) \u003e 80][:2500])\n"}
+,{"stream_name":"stderr","time":306.852084368,"data":"     73     all_ids = tokenizer.encode(full_text, add_special_tokens=False)\n"}
+,{"stream_name":"stderr","time":306.852087999,"data":"\n"}
+,{"stream_name":"stderr","time":306.852092198,"data":"/usr/local/lib/python3.13/dist-packages/datasets/load.py in load_dataset(path, name, data_dir, data_files, split, cache_dir, features, download_config, download_mode, verification_mode, keep_in_memory, save_infos, revision, token, streaming, num_proc, storage_options, **config_kwargs)\n"}
+,{"stream_name":"stderr","time":306.852096002,"data":"   1686 \n"}
+,{"stream_name":"stderr","time":306.852099157,"data":"   1687     # Create a dataset builder\n"}
+,{"stream_name":"stderr","time":306.852102967,"data":"-\u003e 1688     builder_instance = load_dataset_builder(\n"}
+,{"stream_name":"stderr","time":306.852106848,"data":"   1689         path=path,\n"}
+,{"stream_name":"stderr","time":306.852110436,"data":"   1690         name=name,\n"}
+,{"stream_name":"stderr","time":306.852113854,"data":"\n"}
+,{"stream_name":"stderr","time":306.852117613,"data":"/usr/local/lib/python3.13/dist-packages/datasets/load.py in load_dataset_builder(path, name, data_dir, data_files, cache_dir, features, download_config, download_mode, revision, token, storage_options, **config_kwargs)\n"}
+,{"stream_name":"stderr","time":306.852121341,"data":"   1313     if features is not None:\n"}
+,{"stream_name":"stderr","time":306.852125327,"data":"   1314         features = _fix_for_backward_compatible_features(features)\n"}
+,{"stream_name":"stderr","time":306.852129073,"data":"-\u003e 1315     dataset_module = dataset_module_factory(\n"}
+,{"stream_name":"stderr","time":306.852133199,"data":"   1316         path,\n"}
+,{"stream_name":"stderr","time":306.852136645,"data":"   1317         revision=revision,\n"}
+,{"stream_name":"stderr","time":306.852139737,"data":"\n"}
+,{"stream_name":"stderr","time":306.852143037,"data":"/usr/local/lib/python3.13/dist-packages/datasets/load.py in dataset_module_factory(path, revision, download_config, download_mode, data_dir, data_files, cache_dir, **download_kwargs)\n"}
+,{"stream_name":"stderr","time":306.85214668,"data":"   1205                         f\"Couldn't find '{path}' on the Hugging Face Hub either: {type(e1).__name__}: {e1}\"\n"}
+,{"stream_name":"stderr","time":306.85215005,"data":"   1206                     ) from None\n"}
+,{"stream_name":"stderr","time":306.852153856,"data":"-\u003e 1207                 raise e1 from None\n"}
+,{"stream_name":"stderr","time":306.852157546,"data":"   1208     else:\n"}
+,{"stream_name":"stderr","time":306.852160862,"data":"   1209         raise FileNotFoundError(f\"Couldn't find any data file at {relative_to_absolute_path(path)}.\")\n"}
+,{"stream_name":"stderr","time":306.852164501,"data":"\n"}
+,{"stream_name":"stderr","time":306.852169104,"data":"/usr/local/lib/python3.13/dist-packages/datasets/load.py in dataset_module_factory(path, revision, download_config, download_mode, data_dir, data_files, cache_dir, **download_kwargs)\n"}
+,{"stream_name":"stderr","time":306.852173033,"data":"   1180                     download_mode=download_mode,\n"}
+,{"stream_name":"stderr","time":306.852182858,"data":"   1181                     use_exported_dataset_infos=use_exported_dataset_infos,\n"}
+,{"stream_name":"stderr","time":306.852186918,"data":"-\u003e 1182                 ).get_module()\n"}
+,{"stream_name":"stderr","time":306.852190543,"data":"   1183             except GatedRepoError as e:\n"}
+,{"stream_name":"stderr","time":306.852194237,"data":"   1184                 message = f\"Dataset '{path}' is a gated dataset on the Hub.\"\n"}
+,{"stream_name":"stderr","time":306.852197835,"data":"\n"}
+,{"stream_name":"stderr","time":306.852201542,"data":"/usr/local/lib/python3.13/dist-packages/datasets/load.py in get_module(self)\n"}
+,{"stream_name":"stderr","time":306.852205456,"data":"    596             download_config.download_desc = \"Downloading standalone yaml\"\n"}
+,{"stream_name":"stderr","time":306.852210387,"data":"    597         try:\n"}
+,{"stream_name":"stderr","time":306.852214073,"data":"--\u003e 598             standalone_yaml_path = cached_path(\n"}
+,{"stream_name":"stderr","time":306.852218107,"data":"    599                 hf_dataset_url(self.name, config.REPOYAML_FILENAME, revision=self.commit_hash),\n"}
+,{"stream_name":"stderr","time":306.852222162,"data":"    600                 download_config=download_config,\n"}
+,{"stream_name":"stderr","time":306.852225745,"data":"\n"}
+,{"stream_name":"stderr","time":306.852229093,"data":"/usr/local/lib/python3.13/dist-packages/datasets/utils/file_utils.py in cached_path(url_or_filename, download_config, **download_kwargs)\n"}
+,{"stream_name":"stderr","time":306.852232901,"data":"    178             resolved_path = huggingface_hub.HfFileSystem(\n"}
+,{"stream_name":"stderr","time":306.85223647,"data":"    179                 endpoint=config.HF_ENDPOINT, token=download_config.token\n"}
+,{"stream_name":"stderr","time":306.852239811,"data":"--\u003e 180             ).resolve_path(url_or_filename)\n"}
+,{"stream_name":"stderr","time":306.852248616,"data":"    181             try:\n"}
+,{"stream_name":"stderr","time":306.852252763,"data":"    182                 output_path = huggingface_hub.HfApi(\n"}
+,{"stream_name":"stderr","time":306.852255528,"data":"\n"}
+,{"stream_name":"stderr","time":306.852257795,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/hf_file_system.py in resolve_path(self, path, revision)\n"}
+,{"stream_name":"stderr","time":306.852260308,"data":"    305             )\n"}
+,{"stream_name":"stderr","time":306.85226264,"data":"    306 \n"}
+,{"stream_name":"stderr","time":306.852281927,"data":"--\u003e 307         parsed = parse_hf_uri(f\"{constants.HF_PROTOCOL}{path}\")\n"}
+,{"stream_name":"stderr","time":306.852286451,"data":"    308 \n"}
+,{"stream_name":"stderr","time":306.852290387,"data":"    309         # --- Buckets ---\n"}
+,{"stream_name":"stderr","time":306.852294211,"data":"\n"}
+,{"stream_name":"stderr","time":306.852297721,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_hf_uris.py in parse_hf_uri(uri, endpoint)\n"}
+,{"stream_name":"stderr","time":306.852301673,"data":"    317     if type_ == \"bucket\":\n"}
+,{"stream_name":"stderr","time":306.852305656,"data":"    318         return _parse_bucket_body(location, type_, raw=raw)\n"}
+,{"stream_name":"stderr","time":306.852310107,"data":"--\u003e 319     return _parse_repo_body(location, type_, raw=raw)\n"}
+,{"stream_name":"stderr","time":306.852314346,"data":"    320 \n"}
+,{"stream_name":"stderr","time":306.852317971,"data":"    321 \n"}
+,{"stream_name":"stderr","time":306.852321579,"data":"\n"}
+,{"stream_name":"stderr","time":306.852325279,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_hf_uris.py in _parse_repo_body(location, type_, raw)\n"}
+,{"stream_name":"stderr","time":306.852334255,"data":"    615             raise HfUriError(uri=raw, msg=\"Missing repository id before '@'.\")\n"}
+,{"stream_name":"stderr","time":306.852339038,"data":"    616         if repo_id.count(\"/\") != 1:\n"}
+,{"stream_name":"stderr","time":306.85234321,"data":"--\u003e 617             raise HfUriError(uri=raw, msg=f\"Repository id must be 'namespace/name', got '{repo_id}'.\")\n"}
+,{"stream_name":"stderr","time":306.852347558,"data":"    618         # Special refs like 'refs/pr/10' contain '/' and must be matched eagerly,\n"}
+,{"stream_name":"stderr","time":306.852352635,"data":"    619         # otherwise we would split them at the first '/' and treat the rest as a path.\n"}
+,{"stream_name":"stderr","time":306.85235667,"data":"\n"}
+,{"stream_name":"stderr","time":306.852360357,"data":"HfUriError: Invalid HF URI 'hf://datasets/wikitext@b08601e04326c79dfdd32d625aee71d232d685c3/.huggingface.yaml'. Repository id must be 'namespace/name', got 'wikitext'.\n"}
+,{"stream_name":"stderr","time":306.852364787,"data":"\n"}
+,{"stream_name":"stderr","time":309.97155437,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":309.971585182,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":310.229506775,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":310.229532222,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":311.166780232,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":311.275531971,"data":"[NbConvertApp] Writing 224998 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":313.97399684,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":314.934247129,"data":"[NbConvertApp] Writing 786693 bytes to __results__.html\n"}
+]

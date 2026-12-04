@@ -1,0 +1,11 @@
+{
+  "tick": 22,
+  "elapsed_min": 42.8,
+  "checked_at_local": "2026-12-04 17:51:42",
+  "kernels": {
+    "acc_a": {
+      "ref": "tnguyntinnnnnnn/riemannq-v42-qwen7b-gate",
+      "state": "RUNNING"
+    }
+  }
+}

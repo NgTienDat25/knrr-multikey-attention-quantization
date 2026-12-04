@@ -1,0 +1,114 @@
+[{"stream_name":"stderr","time":8.662693678,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.66275036,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.662755216,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.662758139,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.29563323,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.295664965,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.295670826,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.295675464,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.507001926000001,"data":"index, name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":10.507034472,"data":"0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":10.507039984,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":10.67973712,"data":"=== GPU Topology ===\n"}
+,{"stream_name":"stdout","time":10.679760661,"data":"index, name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":10.679765501,"data":"0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":10.679769251,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":31.910520498,"data":"[bootstrap] Copied auto-extracted /kaggle/input/datasets/t4mch1nh/pf-scd-exp-code -\u003e /tmp/pf_scd_exp\n"}
+,{"stream_name":"stdout","time":36.809404518,"data":"[bootstrap] PyTorch=2.11.0+cu130 | Transformers=5.20.2 | GPUs=2\n"}
+,{"stream_name":"stdout","time":147.891788799,"data":"\n"}
+,{"stream_name":"stdout","time":147.891821557,"data":"==================================================================\n"}
+,{"stream_name":"stdout","time":147.891827243,"data":"=== STARTING K-NRR PROBE M1 FOR qwen7b (deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) ===\n"}
+,{"stream_name":"stdout","time":147.891831659,"data":"==================================================================\n"}
+,{"stream_name":"stderr","time":147.957275441,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":147.957296606,"data":"\n"}
+,{"stream_name":"stderr","time":147.957302055,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":149.473563363,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":149.473594903,"data":"\n"}
+,{"stream_name":"stderr","time":149.473600839,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":258.241603294,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (374592 \u003e 16384). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":258.241650375,"data":"\n"}
+,{"stream_name":"stderr","time":258.241656393,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (374592 \u003e 16384). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stdout","time":455.589064111,"data":"[calib] Built 64x1024 calib tokens | EOS=0/16 (0.0%) | \u003c/think\u003e=13/16\n"}
+,{"stream_name":"stdout","time":456.206960357,"data":"[ruler] Built 24 exact T=4096 passages (12 K=1 + 12 K=4)\n"}
+,{"stream_name":"stdout","time":520.919081978,"data":"[qtip] Layer 00/27 done in 63.0s | elapsed=64.9s\n"}
+,{"stream_name":"stdout","time":769.99942305,"data":"[qtip] Layer 04/27 done in 62.2s | elapsed=314.0s\n"}
+,{"stream_name":"stdout","time":1019.019406304,"data":"[qtip] Layer 08/27 done in 62.2s | elapsed=563.0s\n"}
+,{"stream_name":"stdout","time":1267.6774957,"data":"[qtip] Layer 12/27 done in 62.1s | elapsed=811.7s\n"}
+,{"stream_name":"stdout","time":1516.736738935,"data":"[qtip] Layer 16/27 done in 62.0s | elapsed=1060.7s\n"}
+,{"stream_name":"stdout","time":1764.876150888,"data":"[qtip] Layer 20/27 done in 61.8s | elapsed=1308.9s\n"}
+,{"stream_name":"stdout","time":2012.919372173,"data":"[qtip] Layer 24/27 done in 62.1s | elapsed=1556.9s\n"}
+,{"stream_name":"stdout","time":2198.810969485,"data":"[qtip] Layer 27/27 done in 62.0s | elapsed=1742.8s\n"}
+,{"stream_name":"stdout","time":2252.981204023,"data":"[probe] Running FP16 reference pass on 24 x 4096 passages...\n"}
+,{"stream_name":"stdout","time":2780.607377532,"data":"[probe] FP16 done: RULER K=1=100.0%, K=4=100.0%, recon_err=0.222733\n"}
+,{"stream_name":"stdout","time":2780.607418454,"data":"[probe] Swapping 2.50 bpw QTIP weights \u0026 running probe pass...\n"}
+,{"stream_name":"stdout","time":3402.104203637,"data":"[probe] 2.5b done: RULER K=1=100.0%, K=4=100.0%, SNR_drop=1.4%, kappa_ret=1.460\n"}
+,{"stream_name":"stdout","time":3402.104237305,"data":"[probe] Swapping 2.00 bpw QTIP weights \u0026 running probe pass...\n"}
+,{"stream_name":"stdout","time":4020.093821053,"data":"[probe] 2.0b done: RULER K=1=100.0%, K=4=100.0%, SNR_drop=-1.4%, kappa_ret=1.460\n"}
+,{"stream_name":"stdout","time":4071.957808312,"data":"[fkl_audit] Running 20-step FKL row-scale audit (prox=0.05 vs prox=0.01) on short 512-tok sequences...\n"}
+,{"stream_name":"stderr","time":4222.618232557,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":4222.618903332,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":4222.618918688,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":4222.618927058,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":4222.618933068,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":4222.618938341,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":4222.618942772,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":4222.61894718,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":4222.618970102,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":4222.618975344,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":4222.618980462,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":4222.618985689,"data":"Exception encountered at \"In [3]\":\n"}
+,{"stream_name":"stderr","time":4222.619000162,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":4222.619003918,"data":"OutOfMemoryError                          Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":4222.619007503,"data":"/tmp/ipykernel_23/4220172522.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":4222.619014877,"data":"      1 # Cell 2 (Acc B - t4mch1nh): Run Probe M1 on DeepSeek-R1-Distill-Qwen-7B (Biased GQA 7:1 + FKL Scale Audit)\n"}
+,{"stream_name":"stderr","time":4222.619024098,"data":"----\u003e 2 res_qwen7b = run_full_m1_for_model(\n"}
+,{"stream_name":"stderr","time":4222.619027026,"data":"      3     model_tag=\"qwen7b\",\n"}
+,{"stream_name":"stderr","time":4222.619029499,"data":"      4     model_id=\"deepseek-ai/DeepSeek-R1-Distill-Qwen-7B\",\n"}
+,{"stream_name":"stderr","time":4222.619031979,"data":"      5     do_fkl_audit=True,\n"}
+,{"stream_name":"stderr","time":4222.619034378,"data":"\n"}
+,{"stream_name":"stderr","time":4222.619036786,"data":"/tmp/ipykernel_23/2178219689.py in run_full_m1_for_model(model_tag, model_id, do_fkl_audit)\n"}
+,{"stream_name":"stderr","time":4222.6190393,"data":"   1392     fkl_audit = None\n"}
+,{"stream_name":"stderr","time":4222.619041668,"data":"   1393     if do_fkl_audit:\n"}
+,{"stream_name":"stderr","time":4222.619044044,"data":"-\u003e 1394         fkl_audit = run_fkl_qk_scale_audit(model, ckpt_25, fp16_orig, calib_ids, tau_dec=1.0)\n"}
+,{"stream_name":"stderr","time":4222.619046686,"data":"   1395 \n"}
+,{"stream_name":"stderr","time":4222.619049052,"data":"   1396     # Cleanup all heavy temporary checkpoints \u0026 HF model shards so next model has full disk \u0026 RAM\n"}
+,{"stream_name":"stderr","time":4222.619051686,"data":"\n"}
+,{"stream_name":"stderr","time":4222.619054737,"data":"/tmp/ipykernel_23/2178219689.py in run_fkl_qk_scale_audit(model, ckpt_25, fp16_orig_dir, calib_ids, tau_dec)\n"}
+,{"stream_name":"stderr","time":4222.619071634,"data":"   1305                 prox = sum((p.pow(2).sum().to(ldev)) for p in scale_params.values()) if prox_lam \u003e 0 else 0.0\n"}
+,{"stream_name":"stderr","time":4222.619077222,"data":"   1306                 loss = kl + prox_lam * prox\n"}
+,{"stream_name":"stderr","time":4222.619081348,"data":"-\u003e 1307                 loss.backward()\n"}
+,{"stream_name":"stderr","time":4222.619085736,"data":"   1308                 opt.step()\n"}
+,{"stream_name":"stderr","time":4222.61908966,"data":"   1309                 del logits, lse, log_q_top, loss\n"}
+,{"stream_name":"stderr","time":4222.619093575,"data":"\n"}
+,{"stream_name":"stderr","time":4222.619096885,"data":"/usr/local/lib/python3.13/dist-packages/torch/_tensor.py in backward(self, gradient, retain_graph, create_graph, inputs)\n"}
+,{"stream_name":"stderr","time":4222.619100701,"data":"    629                 inputs=inputs,\n"}
+,{"stream_name":"stderr","time":4222.619104164,"data":"    630             )\n"}
+,{"stream_name":"stderr","time":4222.619107534,"data":"--\u003e 631         torch.autograd.backward(\n"}
+,{"stream_name":"stderr","time":4222.619111016,"data":"    632             self, gradient, retain_graph, create_graph, inputs=inputs\n"}
+,{"stream_name":"stderr","time":4222.619114816,"data":"    633         )\n"}
+,{"stream_name":"stderr","time":4222.619118244,"data":"\n"}
+,{"stream_name":"stderr","time":4222.619121535,"data":"/usr/local/lib/python3.13/dist-packages/torch/autograd/__init__.py in backward(tensors, grad_tensors, retain_graph, create_graph, grad_variables, inputs)\n"}
+,{"stream_name":"stderr","time":4222.619125282,"data":"    379     # some Python versions print out the first line of a multi-line function\n"}
+,{"stream_name":"stderr","time":4222.619133193,"data":"    380     # calls in the traceback and some print out the last line\n"}
+,{"stream_name":"stderr","time":4222.619139181,"data":"--\u003e 381     _engine_run_backward(\n"}
+,{"stream_name":"stderr","time":4222.619142913,"data":"    382         tensors,\n"}
+,{"stream_name":"stderr","time":4222.619148197,"data":"    383         grad_tensors_,\n"}
+,{"stream_name":"stderr","time":4222.6191515,"data":"\n"}
+,{"stream_name":"stderr","time":4222.619155123,"data":"/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py in _engine_run_backward(t_outputs, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":4222.619159291,"data":"    867         unregister_hooks = _register_logging_hooks_on_whole_graph(t_outputs)\n"}
+,{"stream_name":"stderr","time":4222.619163401,"data":"    868     try:\n"}
+,{"stream_name":"stderr","time":4222.619167345,"data":"--\u003e 869         return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stderr","time":4222.619171124,"data":"    870             t_outputs, *args, **kwargs\n"}
+,{"stream_name":"stderr","time":4222.619175191,"data":"    871         )  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stderr","time":4222.619179604,"data":"\n"}
+,{"stream_name":"stderr","time":4222.619184152,"data":"OutOfMemoryError: CUDA out of memory. Tried to allocate 594.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 242.81 MiB is free. Including non-PyTorch memory, this process has 14.32 GiB memory in use. Of the allocated memory 13.99 GiB is allocated by PyTorch, and 200.67 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stderr","time":4222.619190188,"data":"\n"}
+,{"stream_name":"stderr","time":4225.571533781,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4225.571578837,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4225.855534125,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4225.855559914,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4227.359658734,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":4227.464683512,"data":"[NbConvertApp] Writing 335650 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":4229.948566425,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4231.143575403,"data":"[NbConvertApp] Writing 874733 bytes to __results__.html\n"}
+]

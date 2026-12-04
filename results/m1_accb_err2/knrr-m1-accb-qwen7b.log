@@ -1,0 +1,148 @@
+[{"stream_name":"stderr","time":7.339752163,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.339809571,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.339815989,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.339820478,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.933858876,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.93388725,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.93389215,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.933895799,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.040017239,"data":"index, name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":9.040059302,"data":"0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":9.040144147,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":9.214229038,"data":"=== GPU Topology ===\n"}
+,{"stream_name":"stdout","time":9.214256135,"data":"index, name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":9.214260414,"data":"0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":9.214263843,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":28.891360488,"data":"[bootstrap] Copied auto-extracted /kaggle/input/datasets/t4mch1nh/pf-scd-exp-code -\u003e /tmp/pf_scd_exp\n"}
+,{"stream_name":"stdout","time":33.188410227,"data":"[bootstrap] PyTorch=2.11.0+cu130 | Transformers=5.20.2 | GPUs=2\n"}
+,{"stream_name":"stdout","time":142.396420048,"data":"\n"}
+,{"stream_name":"stdout","time":142.396452297,"data":"==================================================================\n"}
+,{"stream_name":"stdout","time":142.396459202,"data":"=== STARTING K-NRR PROBE M1 FOR qwen7b (deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) ===\n"}
+,{"stream_name":"stdout","time":142.396464221,"data":"==================================================================\n"}
+,{"stream_name":"stderr","time":142.492080041,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":142.492099646,"data":"\n"}
+,{"stream_name":"stderr","time":142.492104936,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":144.209555774,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":144.20958493,"data":"\n"}
+,{"stream_name":"stderr","time":144.209592775,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":254.174497442,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (374592 \u003e 16384). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":254.174567239,"data":"\n"}
+,{"stream_name":"stderr","time":254.174574429,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (374592 \u003e 16384). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stdout","time":629.611997343,"data":"[calib] Built 64x1024 calib tokens | EOS=0/32 (0.0%) | \u003c/think\u003e=27/32\n"}
+,{"stream_name":"stdout","time":630.233580616,"data":"[ruler] Built 24 exact T=4096 passages (12 K=1 + 12 K=4)\n"}
+,{"stream_name":"stderr","time":653.914293587,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":653.915017277,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":653.915033669,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":653.915043112,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":653.915048793,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":653.915054944,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":653.915060665,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":653.915065582,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":653.915071902,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":653.915117258,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":653.915144974,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":653.915150497,"data":"Exception encountered at \"In [3]\":\n"}
+,{"stream_name":"stderr","time":653.915155402,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":653.915160322,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":653.915165307,"data":"/tmp/ipykernel_23/4220172522.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":653.915172304,"data":"      1 # Cell 2 (Acc B - t4mch1nh): Run Probe M1 on DeepSeek-R1-Distill-Qwen-7B (Biased GQA 7:1 + FKL Scale Audit)\n"}
+,{"stream_name":"stderr","time":653.915181058,"data":"----\u003e 2 res_qwen7b = run_full_m1_for_model(\n"}
+,{"stream_name":"stderr","time":653.915184469,"data":"      3     model_tag=\"qwen7b\",\n"}
+,{"stream_name":"stderr","time":653.915187842,"data":"      4     model_id=\"deepseek-ai/DeepSeek-R1-Distill-Qwen-7B\",\n"}
+,{"stream_name":"stderr","time":653.915191319,"data":"      5     do_fkl_audit=True,\n"}
+,{"stream_name":"stderr","time":653.915194617,"data":"\n"}
+,{"stream_name":"stderr","time":653.915197762,"data":"/tmp/ipykernel_23/1207187609.py in run_full_m1_for_model(model_tag, model_id, do_fkl_audit)\n"}
+,{"stream_name":"stderr","time":653.915201217,"data":"   1291     fp16_orig = m_tmp / \"fp16_orig\"\n"}
+,{"stream_name":"stderr","time":653.915204752,"data":"   1292 \n"}
+,{"stream_name":"stderr","time":653.915207955,"data":"-\u003e 1293     q_info = quantize_dual_rate_qtip_and_measure_defect(\n"}
+,{"stream_name":"stderr","time":653.915211324,"data":"   1294         model_fp16=model,\n"}
+,{"stream_name":"stderr","time":653.915215022,"data":"   1295         spec=spec,\n"}
+,{"stream_name":"stderr","time":653.915218319,"data":"\n"}
+,{"stream_name":"stderr","time":653.915221461,"data":"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py in decorate_context(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":653.915241387,"data":"    122         # pyrefly: ignore [bad-context-manager]\n"}
+,{"stream_name":"stderr","time":653.915244412,"data":"    123         with ctx_factory():\n"}
+,{"stream_name":"stderr","time":653.915247102,"data":"--\u003e 124             return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":653.915249798,"data":"    125 \n"}
+,{"stream_name":"stderr","time":653.915252316,"data":"    126     return decorate_context\n"}
+,{"stream_name":"stderr","time":653.915254933,"data":"\n"}
+,{"stream_name":"stderr","time":653.915257767,"data":"/tmp/ipykernel_23/1207187609.py in quantize_dual_rate_qtip_and_measure_defect(model_fp16, spec, calib_ids, ckpt_dir_25, ckpt_dir_20, s_bits, seed)\n"}
+,{"stream_name":"stderr","time":653.915260592,"data":"    437                     )\n"}
+,{"stream_name":"stderr","time":653.915263264,"data":"    438                     b25 = f25.result()\n"}
+,{"stream_name":"stderr","time":653.915265876,"data":"--\u003e 439                     b20 = f20.result()\n"}
+,{"stream_name":"stderr","time":653.915268562,"data":"    440                     del w1, h1\n"}
+,{"stream_name":"stderr","time":653.91527117,"data":"    441                 else:\n"}
+,{"stream_name":"stderr","time":653.915273929,"data":"\n"}
+,{"stream_name":"stderr","time":653.915276409,"data":"/usr/lib/python3.13/concurrent/futures/_base.py in result(self, timeout)\n"}
+,{"stream_name":"stderr","time":653.915279074,"data":"    451                     raise CancelledError()\n"}
+,{"stream_name":"stderr","time":653.915281789,"data":"    452                 elif self._state == FINISHED:\n"}
+,{"stream_name":"stderr","time":653.915284509,"data":"--\u003e 453                     return self.__get_result()\n"}
+,{"stream_name":"stderr","time":653.915287158,"data":"    454 \n"}
+,{"stream_name":"stderr","time":653.915289681,"data":"    455                 self._condition.wait(timeout)\n"}
+,{"stream_name":"stderr","time":653.915292329,"data":"\n"}
+,{"stream_name":"stderr","time":653.915294797,"data":"/usr/lib/python3.13/concurrent/futures/_base.py in __get_result(self)\n"}
+,{"stream_name":"stderr","time":653.915297434,"data":"    400         if self._exception is not None:\n"}
+,{"stream_name":"stderr","time":653.915300049,"data":"    401             try:\n"}
+,{"stream_name":"stderr","time":653.915302628,"data":"--\u003e 402                 raise self._exception\n"}
+,{"stream_name":"stderr","time":653.915305974,"data":"    403             finally:\n"}
+,{"stream_name":"stderr","time":653.915326056,"data":"    404                 # Break a reference cycle with the exception in self._exception\n"}
+,{"stream_name":"stderr","time":653.91533035,"data":"\n"}
+,{"stream_name":"stderr","time":653.915334257,"data":"/usr/lib/python3.13/concurrent/futures/thread.py in run(self)\n"}
+,{"stream_name":"stderr","time":653.915338639,"data":"     57 \n"}
+,{"stream_name":"stderr","time":653.915342757,"data":"     58         try:\n"}
+,{"stream_name":"stderr","time":653.915346734,"data":"---\u003e 59             result = self.fn(*self.args, **self.kwargs)\n"}
+,{"stream_name":"stderr","time":653.915350276,"data":"     60         except BaseException as exc:\n"}
+,{"stream_name":"stderr","time":653.915353908,"data":"     61             self.future.set_exception(exc)\n"}
+,{"stream_name":"stderr","time":653.915358199,"data":"\n"}
+,{"stream_name":"stderr","time":653.915361855,"data":"/tmp/pf_scd_exp/pf_scd/baselines_sota.py in run_baseline_quantizer(method, weight, hessian, target_bpw, r_out, r_in, already_rotated, seed, wall_clock_cap_sec, teacher_eval_fn, init_qdict, s_bits, consume_hessian)\n"}
+,{"stream_name":"stderr","time":653.915372175,"data":"   2083         )\n"}
+,{"stream_name":"stderr","time":653.915376621,"data":"   2084     elif canonical == \"qtip_trellis\":\n"}
+,{"stream_name":"stderr","time":653.915380783,"data":"-\u003e 2085         w_hat_rot, packed_bytes, actual_bpw, meta = _quantize_qtip_trellis(\n"}
+,{"stream_name":"stderr","time":653.91538485,"data":"   2086             w_rot=w_rot,\n"}
+,{"stream_name":"stderr","time":653.915388573,"data":"   2087             h_rot=h_rot,\n"}
+,{"stream_name":"stderr","time":653.915392931,"data":"\n"}
+,{"stream_name":"stderr","time":653.915397148,"data":"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py in decorate_context(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":653.915401352,"data":"    122         # pyrefly: ignore [bad-context-manager]\n"}
+,{"stream_name":"stderr","time":653.915404878,"data":"    123         with ctx_factory():\n"}
+,{"stream_name":"stderr","time":653.915408443,"data":"--\u003e 124             return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":653.915411945,"data":"    125 \n"}
+,{"stream_name":"stderr","time":653.915415229,"data":"    126     return decorate_context\n"}
+,{"stream_name":"stderr","time":653.915418852,"data":"\n"}
+,{"stream_name":"stderr","time":653.915422405,"data":"/tmp/pf_scd_exp/pf_scd/baselines_sota.py in _quantize_qtip_trellis(w_rot, h_rot, target_bpw, s_bits, seed, consume_h)\n"}
+,{"stream_name":"stderr","time":653.915425937,"data":"    369     cfg = MRTCQConfig(s_bits=int(s_bits), t_blk=32, lut_seed=int(seed), cd_iters=0, gy_cd_iters=0)\n"}
+,{"stream_name":"stderr","time":653.91542965,"data":"    370     luts = MultiRateTCQ.train_gaussian_luts(s_bits=int(s_bits), seed=int(seed))\n"}
+,{"stream_name":"stderr","time":653.91543353,"data":"--\u003e 371     qblock, w_hat_rot = quantize_pack_tcq_ldlq_cd(\n"}
+,{"stream_name":"stderr","time":653.915436988,"data":"    372         w_rot=w_rot,\n"}
+,{"stream_name":"stderr","time":653.915440393,"data":"    373         h_rot=h_rot,\n"}
+,{"stream_name":"stderr","time":653.915443888,"data":"\n"}
+,{"stream_name":"stderr","time":653.915447254,"data":"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py in decorate_context(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":653.915451075,"data":"    122         # pyrefly: ignore [bad-context-manager]\n"}
+,{"stream_name":"stderr","time":653.915454608,"data":"    123         with ctx_factory():\n"}
+,{"stream_name":"stderr","time":653.915458291,"data":"--\u003e 124             return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":653.915462612,"data":"    125 \n"}
+,{"stream_name":"stderr","time":653.91546642,"data":"    126     return decorate_context\n"}
+,{"stream_name":"stderr","time":653.915470868,"data":"\n"}
+,{"stream_name":"stderr","time":653.915474905,"data":"/tmp/pf_scd_exp/pf_scd/quant_v4.py in quantize_pack_tcq_ldlq_cd(w_rot, h_rot, c_inv, row_rates, cfg, luts, cd_iters, slice_width, slice_rates, sw_indices, w_tilde_sw, perm, return_diagnostics, skip_pack, consume_c_inv, consume_h)\n"}
+,{"stream_name":"stderr","time":653.915481118,"data":"    831         can_consume_h = bool(consume_h and eff_cd_iters \u003c= 0 and h_f32.data_ptr() == h_rot.data_ptr())\n"}
+,{"stream_name":"stderr","time":653.9154854,"data":"    832         if padded_d_in == d_in:\n"}
+,{"stream_name":"stderr","time":653.915489865,"data":"--\u003e 833             c_inv_work = _cholesky_inv_upper_safe(h_f32, consume_h=can_consume_h)\n"}
+,{"stream_name":"stderr","time":653.915494531,"data":"    834             if can_consume_h:\n"}
+,{"stream_name":"stderr","time":653.915503681,"data":"    835                 h_f32 = None\n"}
+,{"stream_name":"stderr","time":653.915508285,"data":"\n"}
+,{"stream_name":"stderr","time":653.915512218,"data":"/tmp/pf_scd_exp/pf_scd/quant.py in _cholesky_inv_upper_safe(h_mat, consume_h, low_vram_chunk, _force_chunked)\n"}
+,{"stream_name":"stderr","time":653.915516988,"data":"    894     # Fast path (mult == 0.0): cholesky_ex does not mutate its input, so avoid a full copy when dtype matches.\n"}
+,{"stream_name":"stderr","time":653.915521168,"data":"    895     h_try = h_mat if h_mat.dtype == work_dtype else h_mat.to(dtype=work_dtype)\n"}
+,{"stream_name":"stderr","time":653.91552542,"data":"--\u003e 896     l_h, info = torch.linalg.cholesky_ex(h_try)\n"}
+,{"stream_name":"stderr","time":653.915529975,"data":"    897     if int(info.item()) == 0:\n"}
+,{"stream_name":"stderr","time":653.915533925,"data":"    898         if h_try.data_ptr() != h_mat.data_ptr():\n"}
+,{"stream_name":"stderr","time":653.915537817,"data":"\n"}
+,{"stream_name":"stderr","time":653.915541869,"data":"RuntimeError: lazy wrapper should be called at most once\n"}
+,{"stream_name":"stderr","time":653.915546168,"data":"\n"}
+,{"stream_name":"stderr","time":656.502986935,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":656.503017341,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":656.692553349,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":656.692578019,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":657.541807422,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":657.648355227,"data":"[NbConvertApp] Writing 339487 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":660.216847988,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":661.183316468,"data":"[NbConvertApp] Writing 864309 bytes to __results__.html\n"}
+]

@@ -1,0 +1,5 @@
+model,method,bpw,wt2_ppl,r4k_overall,r4k_k1,r4k_k4,r8k_overall,r8k_k1,r8k_k4,math50_acc,math50_boxed,math50_trunc,math50_loop,gsm50_acc,gsm50_lenient,eval_sec
+llama3b,04_QTIP_Uniform_250_Anchor,2.5044,15.4113,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,,329.1
+llama3b,13_v2_EFW_CRD_AllocOnly_250,2.5044,15.5407,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,,327.6
+llama3b,14_v2_EFW_CRD_CleanCD_250,2.5044,15.3747,1.0,1.0,1.0,1.0,1.0,1.0,0.22,0.5,0.26,0.2,0.02,0.34,895.0
+llama3b,15_v2_EFW_CRD_Full_250,2.5044,13.9425,1.0,1.0,1.0,1.0,1.0,1.0,0.2,0.52,0.2,0.18,0.02,0.28,794.4

@@ -1,0 +1,64 @@
+[{"stream_name":"stderr","time":9.890327635,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.890388378,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.890396014,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.890400903,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.628882222,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.628917378,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.62892329,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.628929385,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.084180151,"data":"index, name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":12.084250724,"data":"0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":12.08425643,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":12.290147863,"data":"index, name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":12.290172993,"data":"0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":12.290178157,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":28.526083614,"data":"[storage] TEMP_ROOT=/kaggle/temp | fstype=overlay | free=2513.07 GiB\n"}
+,{"stream_name":"stdout","time":41.491186646,"data":"[bootstrap] PyTorch=2.11.0+cu130 | Transformers=5.20.2 | GPUs=2\n"}
+,{"stream_name":"stdout","time":172.981845128,"data":"\n"}
+,{"stream_name":"stdout","time":172.981891605,"data":"=========================================================================\n"}
+,{"stream_name":"stdout","time":172.981905542,"data":"=== STARTING OVERNIGHT v0 vs v1 (GP-CRD) SUITE FOR qwen7b (deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) ===\n"}
+,{"stream_name":"stdout","time":172.981909705,"data":"=========================================================================\n"}
+,{"stream_name":"stderr","time":173.048982903,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":173.049035679,"data":"\n"}
+,{"stream_name":"stderr","time":173.049042952,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":174.614802394,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":174.614836616,"data":"\n"}
+,{"stream_name":"stderr","time":174.614843149,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":286.942325288,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (336364 \u003e 16384). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":286.942379945,"data":"\n"}
+,{"stream_name":"stderr","time":286.942395277,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (336364 \u003e 16384). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stdout","time":882.100242678,"data":"[calib] Built 48x1024 shared EOS-unlocked calib | EOS=4/12 | \u003c/think\u003e=5/12\n"}
+,{"stream_name":"stdout","time":972.119038608,"data":"[gp_crd_plan] Mean rates={'q_proj': 2.5739, 'k_proj': 3.5, 'v_proj': 4.0, 'o_proj': 2.5, 'gate_proj': 2.3747, 'up_proj': 2.5419, 'down_proj': 2.5} | GP_bytes=1447647616 \u003c= Unif25_bytes=1447649280 (delta=-1664 B)\n"}
+,{"stream_name":"stdout","time":1111.538494508,"data":"[quant] Layer 00/27 done in 137.8s | elapsed=223.2s\n"}
+,{"stream_name":"stdout","time":1669.156582284,"data":"[quant] Layer 04/27 done in 147.0s | elapsed=780.8s\n"}
+,{"stream_name":"stdout","time":2239.771957823,"data":"[quant] Layer 08/27 done in 143.0s | elapsed=1351.4s\n"}
+,{"stream_name":"stdout","time":2811.326297572,"data":"[quant] Layer 12/27 done in 142.0s | elapsed=1918.1s\n"}
+,{"stream_name":"stdout","time":3380.272330594,"data":"[quant] Layer 16/27 done in 142.9s | elapsed=2491.9s\n"}
+,{"stream_name":"stdout","time":3956.746919247,"data":"[quant] Layer 20/27 done in 145.7s | elapsed=3068.4s\n"}
+,{"stream_name":"stdout","time":4532.342270725,"data":"[quant] Layer 24/27 done in 139.2s | elapsed=3644.0s\n"}
+,{"stream_name":"stdout","time":4949.555033167,"data":"[quant] Layer 27/27 done in 138.7s | elapsed=4061.2s\n"}
+,{"stream_name":"stdout","time":4953.417858381,"data":"[quant] All 7 quantized checkpoints built in 4061.5s | BPWs={'quip_e8_25': 2.5, 'unif25': 2.5034, 'tq_qjl25': 2.5036, 'm3_static25': 2.5038, 'v0_knrr25': 2.5038, 'gp_crd_cd0': 2.5034, 'gp_crd_cd1': 2.5034}\n"}
+,{"stream_name":"stdout","time":5824.693885742,"data":"[prox_fold] Done in 188.9s | val_kl: 1.54206 -\u003e 1.52217 (best_step=10)\n"}
+,{"stream_name":"stdout","time":8275.214264177,"data":"  [01_FP16_Base                ] WT2= 26.690 | R4K= 87.5% | R8K= 85.9% | MATH=44.0% (tr=72%) | GSM=44.0%/54.0% [2398.6s]\n"}
+,{"stream_name":"stdout","time":8998.583716181,"data":"  [02_FP16_plus_SSMaxCtrl      ] WT2= 26.803 | R4K= 87.5% | R8K= 82.8% [670.9s]\n"}
+,{"stream_name":"stdout","time":11465.993216246,"data":"  [03_QuIP_Sharp_E8P_250       ] WT2= 31.773 | R4K= 87.5% | R8K= 78.1% | MATH=42.0% (tr=68%) | GSM=42.0%/56.0% [2414.7s]\n"}
+,{"stream_name":"stdout","time":13931.97296254,"data":"  [04_QTIP_Uniform_250         ] WT2= 29.667 | R4K= 87.5% | R8K= 85.9% | MATH=48.0% (tr=60%) | GSM=52.0%/56.0% [2413.5s]\n"}
+,{"stream_name":"stdout","time":14659.814619719,"data":"  [05_TurboQuant_1_over_c_250  ] WT2= 30.628 | R4K= 87.5% | R8K= 87.5% [675.3s]\n"}
+,{"stream_name":"stdout","time":15389.656795099,"data":"  [06_TurboQuant_QJL_250       ] WT2= 30.633 | R4K= 87.5% | R8K= 87.5% [674.2s]\n"}
+,{"stream_name":"stdout","time":17854.316800633,"data":"  [07_QuantVLA_ATM_OHB_250     ] WT2= 28.011 | R4K= 87.5% | R8K= 85.9% | MATH=52.0% (tr=56%) | GSM=50.0%/58.0% [2411.8s]\n"}
+,{"stream_name":"stdout","time":18603.342600211,"data":"  [08_BlockGTQ_StaticRoPE_250  ] WT2= 29.292 | R4K= 87.5% | R8K= 87.5% [672.0s]\n"}
+,{"stream_name":"stdout","time":21088.101469474,"data":"  [09_v0_KNRR_Full_250         ] WT2= 28.975 | R4K= 87.5% | R8K= 81.2% | MATH=58.0% (tr=62%) | GSM=66.0%/74.0% [2406.7s]\n"}
+,{"stream_name":"stdout","time":21842.855983092,"data":"  [10_v1_GP_CRD_AllocOnly_250  ] WT2= 30.078 | R4K= 87.5% | R8K= 87.5% [669.5s]\n"}
+,{"stream_name":"stdout","time":24304.045639882,"data":"  [11_v1_GP_CRD_CleanCD_250    ] WT2= 28.600 | R4K= 87.5% | R8K= 85.9% | MATH=46.0% (tr=66%) | GSM=54.0%/56.0% [2408.8s]\n"}
+,{"stream_name":"stdout","time":26790.100339176,"data":"  [12_v1_GP_CRD_Full_250       ] WT2= 29.959 | R4K= 87.5% | R8K= 85.9% | MATH=42.0% (tr=68%) | GSM=48.0%/64.0% [2402.8s]\n"}
+,{"stream_name":"stdout","time":26791.007485467,"data":"[MODEL COMPLETE] qwen7b saved in 26617.9s!\n"}
+,{"stream_name":"stdout","time":26792.285209566,"data":"=== ACC B PHASE 2 (v0 vs v1 GP-CRD on Qwen-7B) COMPLETE ===\n"}
+,{"stream_name":"stderr","time":26802.742460669,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":26802.742512175,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":26803.07116427,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":26803.071214425,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":26804.903965335,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":26805.050600864,"data":"[NbConvertApp] Writing 494854 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":26808.160168755,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":26809.719878841,"data":"[NbConvertApp] Writing 1163759 bytes to __results__.html\n"}
+]

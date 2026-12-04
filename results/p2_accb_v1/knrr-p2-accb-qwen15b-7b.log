@@ -1,0 +1,125 @@
+[{"stream_name":"stderr","time":7.767688965,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.767737263,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.767747292,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.767750103,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.358812263,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.358841001,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.358846398,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.358850748,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.513317385,"data":"index, name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":9.513555589,"data":"0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":9.513568632,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":9.719530494,"data":"index, name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":9.719568939,"data":"0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":9.719574337,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":35.966375287,"data":"[bootstrap] PyTorch=2.11.0+cu130 | Transformers=5.20.2 | GPUs=2\n"}
+,{"stream_name":"stdout","time":138.686764006,"data":"\n"}
+,{"stream_name":"stdout","time":138.686809264,"data":"=========================================================================\n"}
+,{"stream_name":"stdout","time":138.686814802,"data":"=== STARTING OVERNIGHT v0 vs v1 (GP-CRD) SUITE FOR qwen1.5b (deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B) ===\n"}
+,{"stream_name":"stdout","time":138.686821238,"data":"=========================================================================\n"}
+,{"stream_name":"stderr","time":138.780595644,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":138.780622647,"data":"\n"}
+,{"stream_name":"stderr","time":138.780641541,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":140.289797832,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":140.289836321,"data":"\n"}
+,{"stream_name":"stderr","time":140.289840997,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":169.906431974,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (336364 \u003e 16384). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":169.906471133,"data":"\n"}
+,{"stream_name":"stderr","time":169.906477306,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (336364 \u003e 16384). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stdout","time":542.718727754,"data":"[calib] Built 48x1024 shared EOS-unlocked calib | EOS=6/12 | \u003c/think\u003e=7/12\n"}
+,{"stream_name":"stdout","time":567.332903523,"data":"[gp_crd_plan] Mean rates={'q_proj': 2.5759, 'k_proj': 3.5, 'v_proj': 4.0, 'o_proj': 2.5, 'gate_proj': 2.3724, 'up_proj': 2.5391, 'down_proj': 2.5} | GP_bytes=290217408 \u003c= Unif25_bytes=290217984 (delta=-576 B)\n"}
+,{"stream_name":"stdout","time":604.173820137,"data":"[quant] Layer 00/27 done in 36.4s | elapsed=55.9s\n"}
+,{"stream_name":"stdout","time":746.347187132,"data":"[quant] Layer 04/27 done in 36.0s | elapsed=198.1s\n"}
+,{"stream_name":"stdout","time":889.239570607,"data":"[quant] Layer 08/27 done in 35.8s | elapsed=341.0s\n"}
+,{"stream_name":"stdout","time":1032.74875997,"data":"[quant] Layer 12/27 done in 35.8s | elapsed=484.5s\n"}
+,{"stream_name":"stdout","time":1177.403357085,"data":"[quant] Layer 16/27 done in 36.3s | elapsed=629.1s\n"}
+,{"stream_name":"stdout","time":1322.080122249,"data":"[quant] Layer 20/27 done in 36.1s | elapsed=773.8s\n"}
+,{"stream_name":"stdout","time":1466.966578093,"data":"[quant] Layer 24/27 done in 35.8s | elapsed=918.7s\n"}
+,{"stream_name":"stdout","time":1572.732023268,"data":"[quant] Layer 27/27 done in 34.9s | elapsed=1024.5s\n"}
+,{"stream_name":"stdout","time":1573.300552963,"data":"[quant] All 7 quantized checkpoints built in 1024.8s | BPWs={'quip_e8_25': 2.5, 'unif25': 2.5079, 'tq_qjl25': 2.5082, 'm3_static25': 2.5088, 'v0_knrr25': 2.5088, 'gp_crd_cd0': 2.5079, 'gp_crd_cd1': 2.5079}\n"}
+,{"stream_name":"stdout","time":1742.635760729,"data":"[prox_fold] Done in 25.3s | val_kl: 1.79417 -\u003e 1.76567 (best_step=10)\n"}
+,{"stream_name":"stdout","time":2637.24595043,"data":"  [01_FP16_Base                ] WT2= 40.692 | R4K= 77.1% | R8K= 73.4% | MATH=38.0% (tr=72%) | GSM=28.0%/40.0% [893.9s]\n"}
+,{"stream_name":"stdout","time":3169.184925871,"data":"  [02_FP16_plus_SSMaxCtrl      ] WT2= 37.138 | R4K= 85.4% | R8K= 42.2% [531.0s]\n"}
+,{"stream_name":"stdout","time":4070.160500492,"data":"  [03_QuIP_Sharp_E8P_250       ] WT2= 67.622 | R4K= 83.3% | R8K= 12.5% | MATH=18.0% (tr=84%) | GSM=20.0%/28.0% [890.5s]\n"}
+,{"stream_name":"stdout","time":4958.957104706,"data":"  [04_QTIP_Uniform_250         ] WT2= 53.654 | R4K= 87.5% | R8K= 31.2% | MATH=24.0% (tr=82%) | GSM=30.0%/36.0% [887.9s]\n"}
+,{"stream_name":"stdout","time":5491.675844056,"data":"  [05_TurboQuant_1_over_c_250  ] WT2= 58.262 | R4K= 87.5% | R8K= 42.2% [531.8s]\n"}
+,{"stream_name":"stdout","time":6032.309604947,"data":"  [06_TurboQuant_QJL_250       ] WT2= 62.189 | R4K= 86.5% | R8K= 32.8% [533.2s]\n"}
+,{"stream_name":"stdout","time":6921.558237595,"data":"  [07_QuantVLA_ATM_OHB_250     ] WT2= 50.629 | R4K= 86.5% | R8K= 26.6% | MATH=30.0% (tr=78%) | GSM=30.0%/40.0% [888.3s]\n"}
+,{"stream_name":"stdout","time":7460.700504715,"data":"  [08_BlockGTQ_StaticRoPE_250  ] WT2= 53.273 | R4K= 87.5% | R8K= 32.8% [531.8s]\n"}
+,{"stream_name":"stdout","time":8354.835353744,"data":"  [09_v0_KNRR_Full_250         ] WT2= 47.998 | R4K= 87.5% | R8K= 25.0% | MATH=28.0% (tr=82%) | GSM=28.0%/34.0% [888.0s]\n"}
+,{"stream_name":"stdout","time":8894.309347468,"data":"  [10_v1_GP_CRD_AllocOnly_250  ] WT2= 51.566 | R4K= 79.2% | R8K= 31.2% [532.2s]\n"}
+,{"stream_name":"stdout","time":9784.560214833,"data":"  [11_v1_GP_CRD_CleanCD_250    ] WT2= 43.318 | R4K= 83.3% | R8K= 35.9% | MATH=24.0% (tr=84%) | GSM=38.0%/52.0% [889.3s]\n"}
+,{"stream_name":"stdout","time":10683.539237264,"data":"  [12_v1_GP_CRD_Full_250       ] WT2= 43.870 | R4K= 77.1% | R8K= 40.6% | MATH=34.0% (tr=82%) | GSM=36.0%/46.0% [888.6s]\n"}
+,{"stream_name":"stdout","time":10684.374411247,"data":"[MODEL COMPLETE] qwen1.5b saved in 10545.7s!\n"}
+,{"stream_name":"stdout","time":10684.374451008,"data":"\n"}
+,{"stream_name":"stdout","time":10684.374456836,"data":"=========================================================================\n"}
+,{"stream_name":"stdout","time":10684.374461653,"data":"=== STARTING OVERNIGHT v0 vs v1 (GP-CRD) SUITE FOR qwen7b (deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) ===\n"}
+,{"stream_name":"stdout","time":10684.37447838,"data":"=========================================================================\n"}
+,{"stream_name":"stderr","time":10814.256920358,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (336364 \u003e 16384). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":10814.258360185,"data":"\n"}
+,{"stream_name":"stderr","time":10814.258382902,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (336364 \u003e 16384). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stdout","time":11387.400054236,"data":"[calib] Built 48x1024 shared EOS-unlocked calib | EOS=4/12 | \u003c/think\u003e=5/12\n"}
+,{"stream_name":"stdout","time":11465.406186128,"data":"[gp_crd_plan] Mean rates={'q_proj': 2.5739, 'k_proj': 3.5, 'v_proj': 4.0, 'o_proj': 2.5, 'gate_proj': 2.3747, 'up_proj': 2.5419, 'down_proj': 2.5} | GP_bytes=1447647616 \u003c= Unif25_bytes=1447649280 (delta=-1664 B)\n"}
+,{"stream_name":"stderr","time":11557.455994207,"data":"Kernel died while waiting for execute reply.\n"}
+,{"stream_name":"stderr","time":11557.609635095,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":11557.612171905,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbclient/client.py\", line 949, in async_execute_cell\n"}
+,{"stream_name":"stderr","time":11557.61218834,"data":"    exec_reply = await self.task_poll_for_reply\n"}
+,{"stream_name":"stderr","time":11557.612193354,"data":"                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11557.612198241,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbclient/client.py\", line 730, in _async_poll_for_reply\n"}
+,{"stream_name":"stderr","time":11557.612203749,"data":"    msg = await ensure_async(self.kc.shell_channel.get_msg(timeout=new_timeout))\n"}
+,{"stream_name":"stderr","time":11557.612208775,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11557.612213374,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbclient/util.py\", line 96, in ensure_async\n"}
+,{"stream_name":"stderr","time":11557.612218006,"data":"    result = await obj\n"}
+,{"stream_name":"stderr","time":11557.61222209,"data":"             ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11557.612226159,"data":"  File \"/usr/local/lib/python3.13/dist-packages/jupyter_client/channels.py\", line 224, in get_msg\n"}
+,{"stream_name":"stderr","time":11557.612232375,"data":"    ready = await self.socket.poll(timeout)\n"}
+,{"stream_name":"stderr","time":11557.612238452,"data":"            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11557.612243169,"data":"asyncio.exceptions.CancelledError\n"}
+,{"stream_name":"stderr","time":11557.612321905,"data":"\n"}
+,{"stream_name":"stderr","time":11557.612343659,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stderr","time":11557.612349342,"data":"\n"}
+,{"stream_name":"stderr","time":11557.61235362,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":11557.614749802,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":11557.614771217,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":11557.614779267,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11557.614795294,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 116, in execute_notebook\n"}
+,{"stream_name":"stderr","time":11557.614799543,"data":"    nb = papermill_engines.execute_notebook_with_engine(\n"}
+,{"stream_name":"stderr","time":11557.614804904,"data":"        engine_name,\n"}
+,{"stream_name":"stderr","time":11557.614812055,"data":"    ...\u003c9 lines\u003e...\n"}
+,{"stream_name":"stderr","time":11557.614814685,"data":"        **engine_kwargs,\n"}
+,{"stream_name":"stderr","time":11557.614816877,"data":"    )\n"}
+,{"stream_name":"stderr","time":11557.614819148,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/engines.py\", line 49, in execute_notebook_with_engine\n"}
+,{"stream_name":"stderr","time":11557.614821575,"data":"    return self.get_engine(engine_name).execute_notebook(nb, kernel_name, **kwargs)\n"}
+,{"stream_name":"stderr","time":11557.61482388,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11557.614826166,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/engines.py\", line 371, in execute_notebook\n"}
+,{"stream_name":"stderr","time":11557.614828602,"data":"    cls.execute_managed_notebook(nb_man, kernel_name, log_output=log_output, **kwargs)\n"}
+,{"stream_name":"stderr","time":11557.614830909,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11557.614833177,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/engines.py\", line 443, in execute_managed_notebook\n"}
+,{"stream_name":"stderr","time":11557.614835546,"data":"    return PapermillNotebookClient(nb_man, **final_kwargs).execute()\n"}
+,{"stream_name":"stderr","time":11557.614837859,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":11557.614840494,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/clientwrap.py\", line 45, in execute\n"}
+,{"stream_name":"stderr","time":11557.614842892,"data":"    self.papermill_execute_cells()\n"}
+,{"stream_name":"stderr","time":11557.614845108,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":11557.614847383,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/clientwrap.py\", line 72, in papermill_execute_cells\n"}
+,{"stream_name":"stderr","time":11557.61484974,"data":"    self.execute_cell(cell, index)\n"}
+,{"stream_name":"stderr","time":11557.614851919,"data":"    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":11557.614854094,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbclient/util.py\", line 84, in wrapped\n"}
+,{"stream_name":"stderr","time":11557.61485651,"data":"    return just_run(coro(*args, **kwargs))\n"}
+,{"stream_name":"stderr","time":11557.614859324,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbclient/util.py\", line 62, in just_run\n"}
+,{"stream_name":"stderr","time":11557.61486172,"data":"    return loop.run_until_complete(coro)\n"}
+,{"stream_name":"stderr","time":11557.61486395,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n"}
+,{"stream_name":"stderr","time":11557.61486615,"data":"  File \"/usr/lib/python3.13/asyncio/base_events.py\", line 726, in run_until_complete\n"}
+,{"stream_name":"stderr","time":11557.614868483,"data":"    return future.result()\n"}
+,{"stream_name":"stderr","time":11557.61487068,"data":"           ~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":11557.614876285,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbclient/client.py\", line 953, in async_execute_cell\n"}
+,{"stream_name":"stderr","time":11557.614878749,"data":"    raise DeadKernelError(\"Kernel died\")\n"}
+,{"stream_name":"stderr","time":11557.614881082,"data":"nbclient.exceptions.DeadKernelError: Kernel died\n"}
+,{"stream_name":"stderr","time":11561.234090097,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":11561.234126834,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":11561.536820902,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":11561.536845898,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":11563.478234362,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":11563.570026081,"data":"[NbConvertApp] Writing 142298 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":11566.048849247,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":11566.574239506,"data":"[NbConvertApp] Writing 858996 bytes to __results__.html\n"}
+]
